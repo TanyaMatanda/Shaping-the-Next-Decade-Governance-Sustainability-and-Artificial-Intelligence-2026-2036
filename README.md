@@ -1,0 +1,2 @@
+# Shaping-the-Next-Decade-Governance-Sustainability-and-Artificial-Intelligence-2026-2036
+Boards must integrate continuous AI model oversight, ESG reporting under CSRD/ISSB, and dynamic risk frameworks (TNFD, AI Act). Success relies on directors with AI/ESG expertise, unified digital platforms for real-time risk and sustainability dashboards, and a culture of perpetual learning to drive predictive, adaptive governance.
